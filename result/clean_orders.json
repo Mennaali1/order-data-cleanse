@@ -1,0 +1,54 @@
+{
+  "orders": [
+    {
+      "orderId": "ORD-001",
+      "city": "6th of October",
+      "zoneHint": "6 October- El Montazah",
+      "address": "6 Oct - El Montazh,, st. 12",
+      "paymentType": "COD",
+      "productType": "fragile",
+      "weight": 2,
+      "deadline": "2025/08/12 16:30"
+    },
+    {
+      "orderId": "ORD-002",
+      "city": "Giza",
+      "zoneHint": "Dokki",
+      "address": "12 Dokki St.",
+      "paymentType": "Prepaid",
+      "productType": "standard",
+      "weight": 3,
+      "deadline": "2025-08-12 18:00"
+    }
+  ],
+  "warnings": [
+    {
+      "orderId": "ORD-001",
+      "message": "Order ID normalized from \" Ord-001 \" to \"ORD-001\""
+    },
+    {
+      "orderId": "ORD-001",
+      "message": "Order ID normalized from \"ord001\" to \"ORD-001\""
+    },
+    {
+      "orderId": "ORD-001",
+      "message": "Weight coerced from \"2\" to 2"
+    },
+    {
+      "orderId": "ORD-001",
+      "message": "Deadline coerced from \"2025/08/12 16:30\" to \"2025-08-12 16:30\""
+    },
+    {
+      "orderId": "ORD-001",
+      "message": "Payment type coerced from \"cod\" to \"COD\""
+    },
+    {
+      "orderId": "ORD-001",
+      "message": "Product type coerced from \"Fragile\" to \"fragile\""
+    },
+    {
+      "orderId": "ORD-002",
+      "message": "Order ID normalized from \"ORD-002.\" to \"ORD-002\""
+    }
+  ]
+}

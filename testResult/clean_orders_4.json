@@ -1,0 +1,64 @@
+{
+  "orders": [
+    {
+      "orderId": "ORD-020",
+      "city": "6th of October",
+      "zoneHint": "6 October - El Montazah",
+      "address": "6 Oct - El Montazah,, St. 12",
+      "paymentType": "COD",
+      "productType": "fragile",
+      "weight": 2,
+      "deadline": "2025-08-15T09:30:00.000Z"
+    },
+    {
+      "orderId": "ORD-021",
+      "city": "6th of October",
+      "zoneHint": "6 Oct-El Montzah",
+      "address": "6 Oct - El Montzah St 5, Apt. 2",
+      "paymentType": "Prepaid",
+      "productType": "standard",
+      "weight": 3,
+      "deadline": "2025-08-15T12:00:00.000Z"
+    },
+    {
+      "orderId": "ORD-022",
+      "city": "Giza",
+      "zoneHint": "Dokki",
+      "address": "12 Dokki St.",
+      "paymentType": "COD",
+      "productType": "fragile",
+      "weight": 4,
+      "deadline": "2025-08-15 17:00"
+    }
+  ],
+  "warnings": [
+    {
+      "orderId": "ORD-020",
+      "message": "Deadline coerced from \"2025-08-15T09:30:00.000Z\" to \"2025-08-15 12:30\""
+    },
+    {
+      "orderId": "ORD-020",
+      "message": "Deadline coerced from \"2025-08-15T09:30:00.000Z\" to \"2025-08-15 12:30\""
+    },
+    {
+      "orderId": "ORD-020",
+      "message": "Deadline coerced from \"2025-08-15T09:30:00.000Z\" to \"2025-08-15 12:30\""
+    },
+    {
+      "orderId": "ORD-021",
+      "message": "Deadline coerced from \"2025-08-15T12:00:00.000Z\" to \"2025-08-15 15:00\""
+    },
+    {
+      "orderId": "ORD-021",
+      "message": "Deadline coerced from \"2025-08-15T12:00:00.000Z\" to \"2025-08-15 15:00\""
+    },
+    {
+      "orderId": "ORD-021",
+      "message": "Address conflict for order ORD-021: \"6 Oct - El Montzah St 5, Apt. 2\" vs \"6 October, El Montazah Street No 5 Apartment 2\""
+    },
+    {
+      "orderId": "ORD-022",
+      "message": "Deadline coerced from \"2025-08-15T14:00:00.000Z\" to \"2025-08-15 17:00\""
+    }
+  ]
+}
